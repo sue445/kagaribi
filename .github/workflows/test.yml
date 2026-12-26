@@ -81,7 +81,7 @@ jobs:
 
       - uses: ruby/setup-ruby@v1.346.0
         with:
-          ruby-version: ruby
+          ruby-version: .tool-versions
           bundler-cache: true
 
       - name: bundle update
@@ -110,7 +110,7 @@ jobs:
 
       - uses: ruby/setup-ruby@v1.346.0
         with:
-          ruby-version: ruby
+          ruby-version: .tool-versions
           bundler-cache: true
 
       - name: bundle update

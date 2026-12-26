@@ -16,3 +16,4 @@ jobs:
     uses: sue445/workflows/.github/workflows/pages-yard.yml@main
     secrets:
       slack-webhook: ${{ secrets.SLACK_WEBHOOK }}
+      ruby-version: .tool-versions

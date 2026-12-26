@@ -9,9 +9,9 @@ jobs:
   build:
     uses: sue445/workflows/.github/workflows/rbs-collection-updater.yml@main
     with:
+      client-id: ${{ vars.GH_APP_CLIENT_ID }}
       assignees: sue445
       auto-merge: true
     secrets:
-      app-id: ${{ secrets.GH_APP_ID }}
       private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
       slack-webhook: ${{ secrets.SLACK_WEBHOOK }}
